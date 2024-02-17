@@ -8,10 +8,24 @@
 | Armor | generic.armor | 0 | Vanilla |
 | Armor Toughness | generic.armor_toughness | 0 | Vanilla |
 | Luck | generic.luck | 0 | Vanilla |
+| Max Absorption | generic.max_absorption | 0 | Vanilla (1.20.2+) (no current icon) |
+| Scale | generic.scale | 1 | Vanilla (1.20.5+) (no current icon) |
+| Step Height | generic.step_height | 0.6 | Vanilla (1.20.5+) (no current icon) |
+| Jump Strength | generic.jump_strength | 0.7 | Vanilla (1.20.5+) (no current icon) |
+| Block Interaction Range | player.block_interaction_range | 4.5 | Vanilla (1.20.5+) (no current icon) |
+| Entity Interaction Range | player.entity_interaction_range | 3 | Vanilla (1.20.5+) (no current icon) |
+| Block Break Speed | player.block_break_speed| 1 | Vanilla (1.20.5+) (no current icon) |
+| Gravity | generic.gravity | 0.08 | Vanilla (1.20.5+) (no current icon) |
+| Safe Fall Distance | generic.safe_fall_distance | 3 | Vanilla (1.20.5+) (no current icon) |
+| Fall Damage Multiplier | generic.fall_damage_multiplier | 1 | Vanilla (1.20.5+) (no current icon) |
 | Swim Speed | forge:swim_speed | 1 | Forge |
 | Nametag Distance | forge:nametag_distance | 64 | Forge (no current icon) |
-| Gravity | forge:entity_gravity | 0.08 | Forge |
-| Reach Distance | forge:reach_distance | 5 | Forge |
+| Gravity (forge) | forge:entity_gravity | 0.08 | Forge |
+| Reach Distance | forge:reach_distance | 5 | Forge (pre 1.19.4) |
+| Attack Range | forge:attack_range | 3 | Forge (1.19.2) (no current icon) |
+| Block Reach Distance | forge:block_reach | 5 | Forge (1.19.4 - 1.20.4) |
+| Entity Reach Distance | forge:entity_reach | 3 | Forge (1.19.4 - 1.20.4) (no current icon) |
+| Step Height Addition (Forge) | forge:step_height_addition | 0 | Forge (1.19.2 - 1.20.4) (no current icon) |
 | Max Stamina (Paragliders) | paraglider:max_stamina | 28 | Paragliders |
 | Max Stamina (Epic Fight) | epicfight:staminar | 0 | Epic Fight (no current icon) |
 | Stamina Regen (Epic Fight) | epicfight:stamina_regen | 0 | Epic Fight (no current icon) |
