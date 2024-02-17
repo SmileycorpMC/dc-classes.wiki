@@ -1,4 +1,5 @@
 | Name | Registry Name | Default Player Value | Mod |
+| - | - | - | - |
 | Max Health | generic.max_health | 20 | Vanilla |
 | Knockback Resistance | generic.knockback_resistance | 0 | Vanilla |
 | Movement Speed | generic.movement_speed | 0.1 | Vanilla |
