@@ -1,3 +1,5 @@
+This is not a definitive list of every attribute from every mod, but the main ones this mod was designed with in mind, other attributes will work, but may need to be configured.
+
 | Name | Registry Name | Default Player Value | Mod |
 | - | - | - | - |
 | Max Health | generic.max_health | 20 | Vanilla |
