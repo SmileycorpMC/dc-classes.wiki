@@ -89,7 +89,7 @@ Items contain a list of items given to the player with a set of properties that 
 
 </details>
 
-###id
+### id
 
 The id is the registry name of an item (as used with the /give command).
 
