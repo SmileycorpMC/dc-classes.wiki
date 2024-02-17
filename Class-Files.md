@@ -1,4 +1,9 @@
+Class files are located in the `data/<identifier>/classes` and are the main files for defining your classes.
+
 Class files feature several properties, as seen in the example below from the dawncraft datapack:
+
+<details>
+<summary>dawncraft:roamer</summary>
 
 ```
 {
@@ -35,4 +40,96 @@ Class files feature several properties, as seen in the example below from the da
 	"animation": "epicfight:biped/combat/bow_shot_mid"
 }
 ```
+
+</details>
+
+## Index
+
+The index property is a single integer that determines the sort order of classes in the class selection gui, starting with the lowest first.
+
+## Attributes
+
+Attributes list a set of values that correspond to game attributes and take a registry name and a double value, you will be able to find the names by looking at entity NBT, or checking [this list](https://github.com/SmileycorpMC/dc-classes/wiki/List-of-Attributes). 
+
+## Skills (Epic Fight Support)
+
+The skills property is defines a set of skills to give the player when they spawn in, they use the registry name of skills, as seen in a datapack that adds the skills as seen in the [epic fight mod](https://github.com/Yesssssman/epicfightmod/tree/1.20.1/src/main/resources/data/epicfight/skill_parameters).
+
+
+
+## Items
+
+Items contain a list of items given to the player with a set of properties that can be given to them.
+
+<details>
+<summary>example</summary>
+
+```
+{
+	"index": 4,
+	"attributes": {
+		"generic.max_health": 17,
+		"paraglider:max_stamina": 42
+	},
+	"starting_skills": [
+		"epicfight:roll",
+		"epicfight:emergency_escape"
+	],
+	"items": [
+		{
+			"id": "irons_spellbooks:iron_spell_book",
+                        "count": 1,
+			"nbt": "{ISB_spellbook:{spells:[{slot:0,level:1,id:4},{slot:1,level:1,id:7},{slot:2,level:1,id:16}],activeSpellIndex:0,spellSlots:5}}"
+	                "slot": "mainhand"		
+		},
+	],
+	"animation": "epicfight:biped/combat/bow_shot_mid"
+}
+```
+
+</details>
+
+###id
+
+The id is the registry name of an item (as used with the /give command).
+
+### count
+
+Count determines how many of an item the player is given.
+
+### nbt
+
+NBT determines the tag compound given to an item (in the same format as used in the /give command).
+Speach marks `"` must be escaped by putting a backslash `\` before them to prevent the class file from failing to load.
+nbt is not required and will be blank by default.
+
+### slot
+
+Slot determines the slot an item is given in, defaulting to `mainhand`.
+
+Items given to `mainhand` will fill up empty slots in the inventory, starting with the hotbar, other slots will replace whatever item is currently in them.
+
+Valid slots include:
+
+<details>
+<summary>slots</summary>
+
+`mainhand`
+
+`offhand`
+
+`head`
+
+`chest`
+
+`legs`
+
+`feet`
+
+</details>
+
+Slots can also determine a curio slot if the mod is installed eg. `curios:back` curio slot items will default to `mainhand` if curios is not installed.
+
+## Animation (Epic Fight)
+Animation determines the pose a player is rendered in if epic fight is installed [as shown here](https://github.com/Yesssssman/epicfightmod/tree/1.20.1/src/main/resources/assets/epicfight/animmodels/animations).
 
