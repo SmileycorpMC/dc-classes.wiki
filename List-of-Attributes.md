@@ -1,4 +1,8 @@
-This is not a definitive list of every attribute from every mod, but the main ones this mod was designed with in mind, other attributes will work, but may need to be configured.
+This is not a definitive list of every attribute from every mod, but the main ones this mod was designed with in mind, other attributes will work, but may need to be configured. 
+
+Expect this list to expand and more icons to be added.
+
+If you have an icon you own for an unused/unadded attribute you wish to be used open a feature request issue and it may get added in future.
 
 | Name | Registry Name | Default Player Value | Mod |
 | - | - | - | - |
