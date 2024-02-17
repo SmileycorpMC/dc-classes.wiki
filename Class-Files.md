@@ -109,26 +109,9 @@ Slot determines the slot an item is given in, defaulting to `mainhand`.
 
 Items given to `mainhand` will fill up empty slots in the inventory, starting with the hotbar, other slots will replace whatever item is currently in them.
 
-Valid slots include:
-
-<details>
-<summary>slots</summary>
-
-`mainhand`
-
-`offhand`
-
-`head`
-
-`chest`
-
-`legs`
-
-`feet`
-
-</details>
-
 Slots can also determine a curio slot if the mod is installed eg. `curios:back` curio slot items will default to `mainhand` if curios is not installed.
+
+[Here's a list of commonly used slots](https://github.com/SmileycorpMC/dc-classes/wiki/List-of-slots).
 
 ## Animation (Epic Fight)
 Animation determines the pose a player is rendered in if epic fight is installed [as shown here](https://github.com/Yesssssman/epicfightmod/tree/1.20.1/src/main/resources/assets/epicfight/animmodels/animations).
