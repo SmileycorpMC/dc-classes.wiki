@@ -72,4 +72,4 @@ You can find a list of default values [here](https://github.com/SmileycorpMC/dc-
 
 `text_colour` determines the colour the text will be rendered as, by default it will be white.
 
-Text colour can either use one of the text formatting colours e.g. `red`, `gold`, or `dark_red`, [check here for a full list](https://minecraft.fandom.com/wiki/Formatting_codes), or `#` followed by a hex code e.g. `#55FF55`.
+Text colour can either use one of the text formatting colours e.g. `red`, `gold`, or `dark_red`, [check here for a full list](https://minecraft.wiki/w/Formatting_codes), or `#` followed by a hex code e.g. `#55FF55`.
