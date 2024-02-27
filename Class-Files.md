@@ -112,7 +112,7 @@ Count determines how many of an item the player is given.
 ### nbt
 
 NBT determines the tag compound given to an item (in the same format as used in the /give command).
-Speach marks `"` must be escaped by putting a backslash `\` before them to prevent the class file from failing to load.
+Speech marks `"` must be escaped by putting a backslash `\` before them to prevent the class file from failing to load.
 nbt is not required and will be blank by default.
 
 ### slot
