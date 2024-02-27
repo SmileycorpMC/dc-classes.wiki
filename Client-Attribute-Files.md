@@ -1,4 +1,4 @@
-### Attribute Icons
+# Attribute Icons
 Attribute icons are the icons rendered at the top of the screen, under the class name.
 
 They are stored at `assets/<namespace>/textures/attribute/<attribute name>.png` in a texture pack, the default one which can be found in the `dcclasses` folder in your config folder.
@@ -8,7 +8,7 @@ the paraglider attribute `paraglider:max_stamina` would be stored at `assets/par
 
 These namespaces correspond to the namespace in the registry name of a given attribute, for example `paraglider:` would correspond to `paraglider` and no namespace would be `minecraft`.
 
-### Attribute Display Properties
+# Attribute Display Properties
 As well as using icons the mod uses attribute display properties, located in the `assets/<namespace>/attributes.json` file.
 
 This namespace can be anything, and does not correspond to anything in particular, but in the example pack attributes have been seperated by mod id.
