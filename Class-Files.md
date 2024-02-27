@@ -37,7 +37,8 @@ Class files feature several properties, as seen in the example below from the da
 			"count": 10
 		}
 	],
-	"animation": "epicfight:biped/combat/bow_shot_mid"
+	"animation": "epicfight:biped/combat/bow_shot_mid",
+        "offset": [0, 0]
 }
 ```
 
@@ -66,24 +67,35 @@ Items contain a list of items given to the player with a set of properties that 
 
 ```
 {
-	"index": 4,
+	"index": 5,
 	"attributes": {
-		"generic.max_health": 17,
-		"paraglider:max_stamina": 42
+		"generic.max_health": 16,
+		"paraglider:max_stamina": 24
 	},
 	"starting_skills": [
 		"epicfight:roll",
-		"epicfight:emergency_escape"
+		"wom:ender_step"
 	],
 	"items": [
 		{
-			"id": "irons_spellbooks:iron_spell_book",
-                        "count": 1,
-			"nbt": "{ISB_spellbook:{spells:[{slot:0,level:1,id:4},{slot:1,level:1,id:7},{slot:2,level:1,id:16}],activeSpellIndex:0,spellSlots:5}}"
-	                "slot": "mainhand"		
+			"id": "irons_spellbooks:wandering_magician_helmet",
+			"slot": "head"
 		},
+		{
+			"id": "irons_spellbooks:wandering_magician_chestplate",
+			"slot": "chest"
+		},
+		{
+			"id": "irons_spellbooks:iron_spell_book",
+			"nbt": "{ISB_spellbook:{spells:[{slot:0,level:1,id:4},{slot:1,level:1,id:7},{slot:2,level:1,id:16}],activeSpellIndex:0,spellSlots:5}}"			
+		},
+		{
+			"id": "minecraft:bread",
+			"count": 6
+		}
 	],
-	"animation": "epicfight:biped/combat/bow_shot_mid"
+	"animation": "wom:biped/skill/enderstep_forward",
+	"offset": [0, -10]
 }
 ```
 
@@ -115,4 +127,52 @@ Slots can also determine a curio slot if the mod is installed eg. `curios:back` 
 
 ## Animation (Epic Fight)
 Animation determines the pose a player is rendered in if epic fight is installed [as shown here](https://github.com/Yesssssman/epicfightmod/tree/1.20.1/src/main/resources/assets/epicfight/animmodels/animations).
+
+## Offset (Epic Fight)
+Offset determines the placement of the epic fight player model when epic fight is installed. It accepts decimal and negative values.
+
+The first value corresponds to the x position, how far right the model is shifted.
+
+The second value corresponds to the y position, how far down the model is shifted.
+
+In the following example from the dawncraft datapack the model is shifted up by 10 units.
+
+<details>
+<summary>example</summary>
+
+```
+{
+	"index": 5,
+	"attributes": {
+		"generic.max_health": 16,
+		"paraglider:max_stamina": 24
+	},
+	"starting_skills": [
+		"epicfight:roll",
+		"wom:ender_step"
+	],
+	"items": [
+		{
+			"id": "irons_spellbooks:wandering_magician_helmet",
+			"slot": "head"
+		},
+		{
+			"id": "irons_spellbooks:wandering_magician_chestplate",
+			"slot": "chest"
+		},
+		{
+			"id": "irons_spellbooks:iron_spell_book",
+			"nbt": "{ISB_spellbook:{spells:[{slot:0,level:1,id:4},{slot:1,level:1,id:7},{slot:2,level:1,id:16}],activeSpellIndex:0,spellSlots:5}}"			
+		},
+		{
+			"id": "minecraft:bread",
+			"count": 6
+		}
+	],
+	"animation": "wom:biped/skill/enderstep_forward",
+	"offset": [0, -10]
+}
+```
+
+</details>
 
