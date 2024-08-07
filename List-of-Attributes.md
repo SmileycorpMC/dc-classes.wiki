@@ -14,24 +14,23 @@ If you have an icon you own for an unused/unadded attribute you wish to be used 
 | Armor | generic.armor | 0 | Vanilla |
 | Armor Toughness | generic.armor_toughness | 0 | Vanilla |
 | Luck | generic.luck | 0 | Vanilla |
-| Max Absorption | generic.max_absorption | 0 | Vanilla (1.20.2+) (no current icon) |
+| Max Absorption | generic.max_absorption | 0 | Vanilla (1.20.2+) |
 | Scale | generic.scale | 1 | Vanilla (1.20.5+) (no current icon) |
-| Step Height | generic.step_height | 0.6 | Vanilla (1.20.5+) (no current icon) |
-| Jump Strength | generic.jump_strength | 0.7 | Vanilla (1.20.5+) (no current icon) |
-| Block Interaction Range | player.block_interaction_range | 4.5 | Vanilla (1.20.5+) (no current icon) |
-| Entity Interaction Range | player.entity_interaction_range | 3 | Vanilla (1.20.5+) (no current icon) |
+| Step Height | generic.step_height | 0.6 | Vanilla (1.20.5+)|
+| Jump Strength | generic.jump_strength | 0.7 | Vanilla (1.20.5+) |
+| Block Interaction Range | player.block_interaction_range | 4.5 | Vanilla (1.20.5+) |
+| Entity Interaction Range | player.entity_interaction_range | 3 | Vanilla (1.20.5+) |
 | Block Break Speed | player.block_break_speed| 1 | Vanilla (1.20.5+) (no current icon) |
-| Gravity | generic.gravity | 0.08 | Vanilla (1.20.5+) (no current icon) |
-| Safe Fall Distance | generic.safe_fall_distance | 3 | Vanilla (1.20.5+) (no current icon) |
-| Fall Damage Multiplier | generic.fall_damage_multiplier | 1 | Vanilla (1.20.5+) (no current icon) |
+| Gravity | generic.gravity | 0.08 | Vanilla (1.20.5+) |
+| Safe Fall Distance | generic.safe_fall_distance | 3 | Vanilla (1.20.5+) |
+| Fall Damage Multiplier | generic.fall_damage_multiplier | 1 | Vanilla (1.20.5+) |
 | Swim Speed | forge:swim_speed | 1 | Forge |
-| Nametag Distance | forge:nametag_distance | 64 | Forge (no current icon) |
 | Gravity (forge) | forge:entity_gravity | 0.08 | Forge |
 | Reach Distance | forge:reach_distance | 5 | Forge (pre 1.19.4) |
-| Attack Range | forge:attack_range | 3 | Forge (1.19.2) (no current icon) |
+| Attack Range | forge:attack_range | 3 | Forge (1.19.2) |
 | Block Reach Distance | forge:block_reach | 5 | Forge (1.19.4 - 1.20.4) |
-| Entity Reach Distance | forge:entity_reach | 3 | Forge (1.19.4 - 1.20.4) (no current icon) |
-| Step Height Addition (Forge) | forge:step_height_addition | 0 | Forge (1.19.2 - 1.20.4) (no current icon) |
+| Entity Reach Distance | forge:entity_reach | 3 | Forge (1.19.4 - 1.20.4) |
+| Step Height Addition (Forge) | forge:step_height_addition | 0 | Forge (1.19.2 - 1.20.4) |
 | Max Stamina (Paragliders) | paraglider:max_stamina | 28 | Paragliders (versions before 1.20.1) |
 | Max Stamina (Epic Fight) | epicfight:staminar | 0 | Epic Fight (no current icon) |
 | Stamina Regen (Epic Fight) | epicfight:stamina_regen | 0 | Epic Fight (no current icon) |
