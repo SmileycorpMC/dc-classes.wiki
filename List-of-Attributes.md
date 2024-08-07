@@ -15,12 +15,12 @@ If you have an icon you own for an unused/unadded attribute you wish to be used 
 | Armor Toughness | generic.armor_toughness | 0 | Vanilla |
 | Luck | generic.luck | 0 | Vanilla |
 | Max Absorption | generic.max_absorption | 0 | Vanilla (1.20.2+) |
-| Scale | generic.scale | 1 | Vanilla (1.20.5+) (no current icon) |
+| Scale | generic.scale | 1 | Vanilla (1.20.5+) |
 | Step Height | generic.step_height | 0.6 | Vanilla (1.20.5+)|
 | Jump Strength | generic.jump_strength | 0.7 | Vanilla (1.20.5+) |
 | Block Interaction Range | player.block_interaction_range | 4.5 | Vanilla (1.20.5+) |
 | Entity Interaction Range | player.entity_interaction_range | 3 | Vanilla (1.20.5+) |
-| Block Break Speed | player.block_break_speed| 1 | Vanilla (1.20.5+) (no current icon) |
+| Block Break Speed | player.block_break_speed| 1 | Vanilla (1.20.5+) |
 | Gravity | generic.gravity | 0.08 | Vanilla (1.20.5+) |
 | Safe Fall Distance | generic.safe_fall_distance | 3 | Vanilla (1.20.5+) |
 | Fall Damage Multiplier | generic.fall_damage_multiplier | 1 | Vanilla (1.20.5+) |
