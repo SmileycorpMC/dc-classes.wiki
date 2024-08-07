@@ -32,7 +32,7 @@ If you have an icon you own for an unused/unadded attribute you wish to be used 
 | Block Reach Distance | forge:block_reach | 5 | Forge (1.19.4 - 1.20.4) |
 | Entity Reach Distance | forge:entity_reach | 3 | Forge (1.19.4 - 1.20.4) (no current icon) |
 | Step Height Addition (Forge) | forge:step_height_addition | 0 | Forge (1.19.2 - 1.20.4) (no current icon) |
-| Max Stamina (Paragliders) | paraglider:max_stamina | 28 | Paragliders |
+| Max Stamina (Paragliders) | paraglider:max_stamina | 28 | Paragliders (versions before 1.20.1) |
 | Max Stamina (Epic Fight) | epicfight:staminar | 0 | Epic Fight (no current icon) |
 | Stamina Regen (Epic Fight) | epicfight:stamina_regen | 0 | Epic Fight (no current icon) |
 | Stun Armor | epicfight:stun_armor | 0 | Epic Fight (no current icon) |
