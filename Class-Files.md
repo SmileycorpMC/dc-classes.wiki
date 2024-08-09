@@ -125,6 +125,35 @@ Slots can also determine a curio slot if the mod is installed eg. `curios:back` 
 
 [Here's a list of commonly used slots](https://github.com/SmileycorpMC/dc-classes/wiki/List-of-slots).
 
+## Hidden
+Hidden is an optional value, that is set false by default, but if set to true the class won't show up in the class selection GUI (but can still be accessed using the pickClass command)
+
+<details>
+<summary>example</summary>
+
+```
+{
+	"index": 0,
+	"attributes": {
+		"generic.max_health": 100,
+		"generic.attack_damage": 100,
+		"generic.armor": 100,
+		"generic.movement_speed": 0.2
+	},
+	"starting_skills": [],
+	"items": [
+		{
+			"id": "minecraft:enchanted_golden_apple",
+			"count": 64,
+			"slot": "mainhand"
+		}
+	],
+	"hidden": true,
+	"animation": "epicfight:biped/combat/sword_auto1"
+}
+
+```
+</details>
 ## Animation (Epic Fight)
 Animation determines the pose a player is rendered in if epic fight is installed [as shown here](https://github.com/Yesssssman/epicfightmod/tree/1.20.1/src/main/resources/assets/epicfight/animmodels/animations).
 
