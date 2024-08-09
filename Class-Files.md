@@ -139,8 +139,8 @@ Below is a list of valid command stages.
 
 | Stage | Additional Properties | Description |
 | - | - | - |
-| pick_class | | The command will run whenever a player is given the associated class perfect for granting gamestages or advancements |
-| respawn | N/A | The command will run whenever a player is given the associated class, or respawns perfect for giving things like potion effects |
+| pick_class | N/A | The command will run whenever a player is given the associated class perfect for granting gamestages or advancements |
+| respawn | N/A | The command will run whenever a player is given the associated class, or respawns, perfect for giving things like potion effects |
 | attack | N/A | The command will run whenever a player with the class attacks an entity |
 | hurt | N/A | The command will run whenever a player with the class is damaged |
 | die | N/A | The command will run whenever a player with the class dies |
