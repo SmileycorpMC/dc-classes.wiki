@@ -153,7 +153,10 @@ Hidden is an optional value, that is set false by default, but if set to true th
 }
 
 ```
+
 </details>
+
+
 ## Animation (Epic Fight)
 Animation determines the pose a player is rendered in if epic fight is installed [as shown here](https://github.com/Yesssssman/epicfightmod/tree/1.20.1/src/main/resources/assets/epicfight/animmodels/animations).
 
