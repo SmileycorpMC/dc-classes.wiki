@@ -127,7 +127,7 @@ Slots can also determine a curio slot if the mod is installed eg. `curios:back` 
 
 ## Commands
 
-New to 1.1.5 classes can now run commands, these can be anything from giving a player a gamestage when they select the class, to leaving behind a trail of fire (or tnt) wherever they walk.
+New to 1.1.5, classes can now run commands, these can be anything from giving a player a gamestage when they select the class, to leaving behind a trail of fire (or tnt) wherever they walk.
 
 There are two methods of adding commands as shown in the below examples, you can either use a string value with just the command you want to run or a JSON object specifing the command and the "stage" that a command will run. When using just a string, if the stage property doesn't exist or has an invalid entry the property will default to `pick_class`.
 
