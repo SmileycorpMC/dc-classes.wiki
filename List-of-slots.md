@@ -10,7 +10,6 @@ Non curio slots from other mods will not work, but if you open a feature request
 | chest | Vanilla |
 | legs | Vanilla |
 | boots | Vanilla |
-| mainhand | Vanilla |
 | curios:back | Curios |
 | curios:belt | Curios |
 | curios:body | Curios |
