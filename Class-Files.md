@@ -129,10 +129,28 @@ Slots can also determine a curio slot if the mod is installed eg. `curios:back` 
 
 New to 1.1.5 classes can now run commands, these can be anything from giving a player a gamestage when they select the class, to leaving behind a trail of fire (or tnt) wherever they walk.
 
+There are two methods of adding commands as shown in the below examples, you can either use a string value with just the command you want to run or a JSON object specifing the command and the "stage" that a command will run. When using just a string, if the stage property doesn't exist or has an invalid entry the property will default to `pick_class`.
+
+When specifying commands @p will always be replaced with the player the command is currently firing for.
+
+### command stages
+
+Below is a list of valid command stages.
+
+| Stage | Additional Properties | Description |
+| - | - | - |
+| pick_class | | The command will run whenever a player is given the associated class perfect for granting gamestages or advancements |
+| respawn | | The command will run whenever a player is given the associated class, or respawns perfect for giving things like potion effects |
+| attack | | The command will run whenever a player with the class attacks an entity |
+| hurt | | The command will run whenever a player with the class is damaged |
+| die | | The command will run whenever a player with the class dies |
+| kill | | The command will run whenever a player with the class kills another entity |
+| tick | interval | The command will run every X ticks where X is specified by the interval property, or if it doesn't exist, every tick |
+
 </details>
 
 <details>
-<summary>example2</summary>
+<summary>example1</summary>
 
 ```
 {
@@ -145,7 +163,7 @@ New to 1.1.5 classes can now run commands, these can be anything from giving a p
 	"animation": "epicfight:biped/living/run",
 	"offset": [0, 0],
 	"commands": [
-		"/gamestage add @s artificer true"
+		"/gamestage add @p artificer true"
 	]
 }
 ```
@@ -174,7 +192,7 @@ New to 1.1.5 classes can now run commands, these can be anything from giving a p
 	"commands": [
 		{
 			"stage": "respawn",
-			"command": "/effect give @s minecraft:fire_resistance 1000000 0 true"
+			"command": "/effect give @p minecraft:fire_resistance 1000000 0 true"
 		},
 		{
 			"stage": "tick",
