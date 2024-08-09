@@ -125,6 +125,68 @@ Slots can also determine a curio slot if the mod is installed eg. `curios:back` 
 
 [Here's a list of commonly used slots](https://github.com/SmileycorpMC/dc-classes/wiki/List-of-slots).
 
+## Commands
+
+New to 1.1.5 classes can now run commands, these can be anything from giving a player a gamestage when they select the class, to leaving behind a trail of fire (or tnt) wherever they walk.
+
+</details>
+
+<details>
+<summary>example2</summary>
+
+```
+{
+	"index": 1,
+	"attributes": {
+		"generic.max_health": 20
+	},
+	"starting_skills": [],
+	"items": [],
+	"animation": "epicfight:biped/living/run",
+	"offset": [0, 0],
+	"commands": [
+		"/gamestage add @s artificer true"
+	]
+}
+```
+
+</details>
+
+<details>
+<summary>example2</summary>
+
+```
+{
+	"index": 11,
+	"attributes": {
+		"generic.max_health": 8,
+		"paraglider:max_stamina": 26
+	},
+	"starting_skills": [],
+	"items": [
+		{
+			"id": "minecraft:stone_sword",
+			"slot": "mainhand"
+		}
+	],
+	"animation": "epicfight:biped/living/run",
+	"offset": [0, 0],
+	"commands": [
+		{
+			"stage": "respawn",
+			"command": "/effect give @s minecraft:fire_resistance 1000000 0 true"
+		},
+		{
+			"stage": "tick",
+			"interval": 5,
+			"command": "/setblock ~ ~ ~ minecraft:fire keep"
+		}
+	]
+}
+```
+
+</details>
+
 ## Hidden
 Hidden is an optional value, that is set false by default, but if set to true the class won't show up in the class selection GUI (but can still be accessed using the pickClass command)
 
