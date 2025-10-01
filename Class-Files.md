@@ -240,6 +240,8 @@ Hidden is an optional value, that is set false by default, but if set to true th
 ## Animation (Epic Fight)
 Animation determines the pose a player is rendered in if epic fight is installed [as shown here](https://github.com/Yesssssman/epicfightmod/tree/1.20.1/src/main/resources/assets/epicfight/animmodels/animations).
 
+**Note: Animations currently do not work in the 1.20.1 version, due to massive changes in how epic fight handles it's rendering in recent versions.**
+
 ## Offset (Epic Fight)
 Offset determines the placement of the epic fight player model when epic fight is installed. It accepts decimal and negative values.
 
